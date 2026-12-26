@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480">
+<defs>
+<radialGradient id="bg" cx="50%" cy="52%" r="62%"><stop offset="0" stop-color="#2c3d06"/><stop offset=".55" stop-color="#141a08"/><stop offset="1" stop-color="#0b0b0b"/></radialGradient>
+<linearGradient id="body" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3b3b3b"/><stop offset="1" stop-color="#151515"/></linearGradient>
+<linearGradient id="dark" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#242424"/><stop offset="1" stop-color="#0d0d0d"/></linearGradient>
+<linearGradient id="lime" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#cdf83f"/><stop offset="1" stop-color="#86b010"/></linearGradient>
+<filter id="blur" x="-50%" y="-200%" width="200%" height="500%"><feGaussianBlur stdDeviation="18"/></filter>
+</defs>
+<rect width="640" height="480" fill="url(#bg)"/>
+<ellipse cx="320" cy="400" rx="190" ry="22" fill="#b4e61a" opacity=".5" filter="url(#blur)"/><path d="M196 118 L186 40 L262 82Z" fill="url(#lime)" /><path d="M444 118 L454 40 L378 82Z" fill="url(#lime)" /><path d="M170 270 C160 40 480 40 470 270" fill="none" stroke="#565656" stroke-width="30" stroke-linecap="round"/><path d="M170 270 C160 40 480 40 470 270" fill="none" stroke="#1b1b1b" stroke-width="25" stroke-linecap="round"/><g transform="translate(170 300) scale(-1 1)"><rect x="-30.0" y="-78.0" width="44.0" height="156.0" rx="22" fill="#0b0b0b" stroke="#565656" stroke-width="2"/><rect x="4.0" y="-70.0" width="46.0" height="140.0" rx="23" fill="url(#body)" stroke="#565656" stroke-width="2"/><rect x="20.0" y="-40.0" width="12.0" height="80.0" rx="6" fill="url(#lime)" /></g><g transform="translate(470 300) scale(1 1)"><rect x="-30.0" y="-78.0" width="44.0" height="156.0" rx="22" fill="#0b0b0b" stroke="#565656" stroke-width="2"/><rect x="4.0" y="-70.0" width="46.0" height="140.0" rx="23" fill="url(#body)" stroke="#565656" stroke-width="2"/><rect x="20.0" y="-40.0" width="12.0" height="80.0" rx="6" fill="url(#lime)" /></g><path d="M148 350 C150 418 215 426 262 418" fill="none" stroke="#565656" stroke-width="8" stroke-linecap="round"/><rect x="252.0" y="404.0" width="44.0" height="24.0" rx="12" fill="url(#lime)" />
+</svg>

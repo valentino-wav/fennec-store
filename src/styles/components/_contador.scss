@@ -1,0 +1,44 @@
+@use "../abstracts/variables" as *;
+
+// ----------  Selector de cantidad  ----------
+.agregar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1rem;
+}
+
+.contador {
+  display: inline-flex;
+  align-items: center;
+  border: 2px solid $borde-boton;
+  border-radius: $radio-pildora;
+
+  button {
+    width: 48px;
+    height: 48px;
+    border: 0;
+    border-radius: 50%;
+    background: transparent;
+    color: $blanco;
+    font-size: 1.4rem;
+    line-height: 1;
+    cursor: pointer;
+    transition: color 0.2s ease;
+
+    &:hover:not(:disabled) {
+      color: $lima;
+    }
+
+    &:disabled {
+      opacity: 0.35;
+      cursor: not-allowed;
+    }
+  }
+
+  output {
+    min-width: 2.5rem;
+    text-align: center;
+    font-family: $fuente-titulos;
+  }
+}

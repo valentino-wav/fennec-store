@@ -1,0 +1,34 @@
+@use "../abstracts/variables" as *;
+
+// ----------  Indicador de carga  ----------
+.loader {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+  padding: 6rem 1.5rem;
+  color: $texto-suave;
+
+  p {
+    margin: 0;
+  }
+
+  .loader-giro {
+    width: 44px;
+    height: 44px;
+    border: 4px solid $borde-input;
+    border-top-color: $lima;
+    border-radius: 50%;
+    animation: girar 0.9s linear infinite;
+  }
+}
+
+@keyframes girar {
+  to { transform: rotate(360deg); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .loader .loader-giro {
+    animation-duration: 3s;
+  }
+}

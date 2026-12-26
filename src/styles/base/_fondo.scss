@@ -1,0 +1,46 @@
+@use "../abstracts/variables" as *;
+
+//Fondo animado con puntos blancos 
+
+// Capa base: puntos chicos, blancos tenues
+body::before,
+body::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;            // detrás de todo el contenido
+  pointer-events: none;   // no interfiere con clics
+}
+
+// ----- Capa A: puntos chicos, lentos -----
+body::before {
+  background-image: radial-gradient(circle, rgba($blanco, 0.35) 1px, transparent 1.5px);
+  background-size: 44px 44px;
+  animation: deriva-a 60s linear infinite;
+}
+
+// ----- Capa B: puntos más separados, con leve tinte lima, otra velocidad -----
+body::after {
+  background-image: radial-gradient(circle, rgba($lima, 0.25) 1.5px, transparent 2px);
+  background-size: 90px 90px;
+  animation: deriva-b 90s linear infinite;
+}
+
+// Desplazamientos (el patrón en mosaico se repite → movimiento continuo)
+@keyframes deriva-a {
+  from { background-position: 0 0; }
+  to   { background-position: 220px 380px; }
+}
+
+@keyframes deriva-b {
+  from { background-position: 0 0; }
+  to   { background-position: -300px 260px; }
+}
+
+// Accesibilidad: si el usuario pidió menos movimiento, dejamos los puntos quietos
+@media (prefers-reduced-motion: reduce) {
+  body::before,
+  body::after {
+    animation: none;
+  }
+}

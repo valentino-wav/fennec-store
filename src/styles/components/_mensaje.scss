@@ -1,0 +1,28 @@
+@use "../abstracts/variables" as *;
+
+// ----------  Avisos: vacíos, errores y 404  ----------
+.mensaje {
+  max-width: 640px;
+  margin: 0 auto;
+  padding: 6rem 1.5rem;
+  text-align: center;
+
+  .mensaje-titulo {
+    font-size: clamp(1.75rem, 4vw, 2.5rem);
+    margin: 0 0 1rem;
+  }
+
+  .mensaje-texto {
+    color: $texto-suave;
+    font-size: 1.1rem;
+    line-height: 1.6;
+    margin: 0 0 2rem;
+  }
+
+  .mensaje-acciones {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1rem;
+  }
+}

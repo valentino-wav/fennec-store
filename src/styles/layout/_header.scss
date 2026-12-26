@@ -1,0 +1,211 @@
+@use "sass:color";
+@use "../abstracts/variables" as *;
+@use "../abstracts/mixins" as *;
+
+// ----------  Header  ----------
+.site-header {
+  background-color: $negro;
+  color: $blanco;
+  border-bottom: 1px solid $blanco;
+
+  a {
+    color: $blanco;
+    text-decoration: none;
+  }
+}
+
+.nav-principal {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 1.25rem 2.5rem;
+
+  .logo {
+    flex: 1 1 0; // mismo ancho que la columna derecha -> menú centrado
+    display: flex;
+
+    .logo-img {
+      height: 80px;
+      width: auto;
+      display: block;
+    }
+  }
+
+  .menu {
+    display: flex;
+    justify-content: center;
+    gap: 2.25rem;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+
+    a {
+      font-size: 0.95rem;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      transition: color 0.2s ease;
+
+      &:hover,
+      &.activo {
+        color: $lima;
+      }
+    }
+  }
+
+  // Columna derecha: carrito y sesión
+  .nav-acciones {
+    flex: 1 1 0;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 1.25rem;
+    min-width: 0; // permite recortar un email largo en lugar de desbordar
+  }
+
+  .cart-widget {
+    @include flex-centro;
+    position: relative;
+    flex-shrink: 0;
+    min-width: 44px; // área cómoda para tocar en celular
+    min-height: 44px;
+    transition: color 0.2s ease;
+
+    &:hover {
+      color: $lima;
+    }
+  }
+
+  // Cantidad de unidades sobre el ícono
+  .cart-cantidad {
+    @include flex-centro;
+    position: absolute;
+    top: 0;
+    right: 0;
+    min-width: 20px;
+    height: 20px;
+    padding: 0 5px;
+    border-radius: $radio-pildora;
+    background-color: $lima;
+    color: $negro;
+    font-size: 0.75rem;
+    font-weight: 700;
+  }
+
+  .btn-nav {
+    @include boton-pildora;
+    background-color: $lima;
+    color: $negro;
+    font-size: 0.85rem;
+    letter-spacing: 0.08em;
+    padding: 0.7rem 1.4rem;
+    white-space: nowrap;
+    border: 0;
+    cursor: pointer;
+    transition: transform 0.2s ease, background-color 0.2s ease;
+
+    &:hover {
+      background-color: color.adjust($lima, $lightness: 8%);
+      transform: translateY(-2px);
+    }
+  }
+
+  // Usuario autenticado: email y botón para salir
+  .sesion {
+    display: flex;
+    align-items: center;
+    gap: 0.9rem;
+    min-width: 0;
+  }
+
+  // Acceso al perfil
+  .sesion-perfil {
+    display: flex;
+    align-items: center;
+    gap: 0.4rem;
+    min-width: 0;
+    max-width: min(200px, 100%);
+    padding: 0.4rem 0;
+    color: $texto-tenue;
+    font-size: 0.9rem;
+    transition: color 0.2s ease;
+
+    svg {
+      flex-shrink: 0;
+    }
+
+    &:hover {
+      color: $lima;
+    }
+  }
+
+  .sesion-email {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+  // Notebooks chicas: el email va arriba del botón para que se pueda leer
+  @include responsive(1280px) {
+    .menu {
+      gap: 1.5rem;
+    }
+
+    .sesion {
+      flex-direction: column;
+      align-items: flex-end;
+      gap: 0;
+    }
+
+    .sesion-perfil {
+      font-size: 0.8rem;
+    }
+  }
+
+  // Tablet y celular: logo y acciones arriba, menú en una segunda fila
+  @include responsive($bp-desktop) {
+    flex-wrap: wrap;
+    padding: 1rem 1.25rem;
+
+    .logo .logo-img {
+      height: 60px;
+    }
+
+    .menu {
+      order: 3;
+      flex: 1 0 100%;
+      flex-wrap: wrap;
+      gap: 0.25rem 1.25rem;
+
+      a {
+        display: block;
+        padding: 0.5rem 0;
+      }
+    }
+  }
+
+  @include responsive($bp-movil) {
+    .logo {
+      flex: 0 0 auto; // deja más lugar para el carrito y el email
+    }
+
+    .nav-acciones {
+      gap: 0.75rem;
+    }
+
+    .sesion-perfil {
+      max-width: min(160px, 100%);
+    }
+
+    .menu {
+      justify-content: space-between;
+      gap: 0.25rem 0.5rem;
+
+      a {
+        font-size: 0.7rem;
+        letter-spacing: 0.02em;
+      }
+    }
+  }
+}

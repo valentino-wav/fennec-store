@@ -1,0 +1,43 @@
+@use "../abstracts/variables" as *;
+
+// ----------  Hero  ----------
+.hero {
+  text-align: center;
+  color: $blanco;
+  padding: 5rem 1.5rem;
+
+  .hero-eyebrow {
+    text-transform: uppercase;
+    letter-spacing: 0.18em;
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: $lima;
+    margin-bottom: 1.25rem;
+  }
+
+  .hero-titulo {
+    font-size: clamp(2.5rem, 6vw, 4.5rem);
+    font-weight: 800;
+    line-height: 1.1;
+    max-width: 16ch;
+    margin: 0 auto 1.5rem;
+
+    .resaltado {
+      color: $lima; // palabra destacada en lima
+    }
+  }
+
+  .hero-sub {
+    max-width: 600px;
+    margin: 0 auto 2.5rem;
+    font-size: 1.15rem;
+    color: $texto-suave; // gris claro para el subtítulo
+  }
+
+  .hero-acciones {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+  }
+}

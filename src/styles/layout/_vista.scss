@@ -1,0 +1,28 @@
+@use "../abstracts/variables" as *;
+@use "../abstracts/placeholders";
+
+// ----------  Contenedor común de cada vista  ----------
+.vista {
+  @extend %seccion;
+  width: 100%;
+  padding: 4rem 1.5rem;
+
+  .vista-titulo {
+    font-size: clamp(2rem, 4vw, 3rem);
+    text-align: center;
+    margin: 0 0 2.5rem;
+  }
+
+  .vista-intro {
+    margin: -1.25rem 0 2.5rem;
+    text-align: center;
+    color: $texto-suave;
+    font-size: 1.1rem;
+    line-height: 1.6;
+  }
+}
+
+// Variante para formularios
+.vista.vista-angosta {
+  max-width: 480px;
+}

@@ -1,0 +1,63 @@
+@use "../abstracts/variables" as *;
+
+// ----------  Perfil y órdenes del usuario  ----------
+.vista.perfil {
+  max-width: 760px;
+
+  .vista-intro {
+    overflow-wrap: anywhere;
+  }
+
+  .mensaje,
+  .loader {
+    padding-block: 2.5rem;
+  }
+}
+
+.perfil-subtitulo {
+  margin: 0 0 1.25rem;
+  font-size: 1.4rem;
+}
+
+.ordenes,
+.orden-productos {
+  display: grid;
+  gap: 1.25rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.orden {
+  padding: 1.5rem;
+  background-color: $gris-card;
+  border: 1px solid $borde-suave;
+  border-radius: $radio-card;
+
+  h3 {
+    margin: 0;
+    font-size: 1.05rem;
+  }
+
+  .orden-encabezado p {
+    margin: 0.35rem 0 0;
+    color: $lima;
+    font-family: ui-monospace, Consolas, monospace;
+    font-size: 0.9rem;
+    overflow-wrap: anywhere;
+  }
+
+  .orden-productos {
+    gap: 0.6rem;
+    margin: 1.25rem 0;
+    padding: 1.25rem 0;
+    border-block: 1px solid $borde-input;
+  }
+
+  .orden-entrega {
+    margin: 0.75rem 0 0;
+    color: $texto-suave;
+    line-height: 1.5;
+    overflow-wrap: anywhere;
+  }
+}

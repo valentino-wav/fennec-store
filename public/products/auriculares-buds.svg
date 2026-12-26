@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480">
+<defs>
+<radialGradient id="bg" cx="50%" cy="52%" r="62%"><stop offset="0" stop-color="#2c3d06"/><stop offset=".55" stop-color="#141a08"/><stop offset="1" stop-color="#0b0b0b"/></radialGradient>
+<linearGradient id="body" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3b3b3b"/><stop offset="1" stop-color="#151515"/></linearGradient>
+<linearGradient id="dark" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#242424"/><stop offset="1" stop-color="#0d0d0d"/></linearGradient>
+<linearGradient id="lime" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#cdf83f"/><stop offset="1" stop-color="#86b010"/></linearGradient>
+<filter id="blur" x="-50%" y="-200%" width="200%" height="500%"><feGaussianBlur stdDeviation="18"/></filter>
+</defs>
+<rect width="640" height="480" fill="url(#bg)"/>
+<ellipse cx="320" cy="400" rx="190" ry="22" fill="#b4e61a" opacity=".5" filter="url(#blur)"/><g transform="translate(236 0) scale(1 1)"><rect x="-2.0" y="130.0" width="24.0" height="104.0" rx="12" fill="url(#body)" stroke="#565656" stroke-width="2"/><ellipse cx="-8" cy="134" rx="38" ry="34" fill="url(#body)" stroke="#565656" stroke-width="2"/><ellipse cx="-38" cy="140" rx="15" ry="20" fill="#0b0b0b" stroke="#565656" stroke-width="2"/><rect x="6.0" y="190.0" width="8.0" height="30.0" rx="4" fill="#b4e61a" /></g><g transform="translate(404 0) scale(-1 1)"><rect x="-2.0" y="130.0" width="24.0" height="104.0" rx="12" fill="url(#body)" stroke="#565656" stroke-width="2"/><ellipse cx="-8" cy="134" rx="38" ry="34" fill="url(#body)" stroke="#565656" stroke-width="2"/><ellipse cx="-38" cy="140" rx="15" ry="20" fill="#0b0b0b" stroke="#565656" stroke-width="2"/><rect x="6.0" y="190.0" width="8.0" height="30.0" rx="4" fill="#b4e61a" /></g><rect x="190.0" y="268.0" width="260.0" height="126.0" rx="56" fill="url(#body)" stroke="#565656" stroke-width="2"/><path d="M192 316 H448" fill="none" stroke="#0b0b0b" stroke-width="4"/><circle cx="320.0" cy="338.0" r="5" fill="#b4e61a" /><path d="M-20-22 L-5-4 H5 L20-22 L15 3 L0 20 L-15 3Z" transform="translate(320 366) scale(0.8)" fill="#b4e61a"/>
+</svg>

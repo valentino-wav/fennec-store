@@ -1,0 +1,68 @@
+@use "sass:color";
+@use "../abstracts/variables" as *;
+@use "../abstracts/mixins" as *;
+
+// ----------  Botones reutilizables  ----------
+.btn-lima,
+.btn-borde {
+  @include boton-pildora; // forma píldora + tipografía
+  font-size: 0.95rem;
+  letter-spacing: 0.08em;
+  cursor: pointer;
+  padding: 0.8rem 2rem;
+  transition: transform 0.2s ease, background-color 0.2s ease, color 0.2s ease;
+
+  &:hover {
+    transform: translateY(-2px);
+  }
+
+  &:disabled {
+    opacity: 0.6;
+    cursor: progress;
+    transform: none;
+  }
+}
+
+// Botón sólido lima
+.btn-lima {
+  background-color: $lima;
+  color: $negro;
+  border: 2px solid $lima;
+
+  &:hover {
+    color: $negro;
+    background-color: color.adjust($lima, $lightness: 8%);
+  }
+}
+
+// Botón con borde (secundario)
+.btn-borde {
+  background-color: transparent;
+  color: $blanco;
+  border: 2px solid $borde-boton;
+
+  &:hover {
+    color: $negro;
+    background-color: $blanco;
+    border-color: $blanco;
+  }
+}
+
+// Botón de texto, para acciones secundarias (eliminar, vaciar)
+.btn-texto {
+  min-height: 44px;
+  padding: 0 0.5rem;
+  border: 0;
+  background: transparent;
+  color: $texto-suave;
+  font-family: $fuente-texto;
+  font-size: 0.95rem;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  cursor: pointer;
+  transition: color 0.2s ease;
+
+  &:hover {
+    color: $lima;
+  }
+}

@@ -1,0 +1,20 @@
+@use "../abstracts/variables" as *;
+
+// ----------  Tipografía  ----------
+// Pliant        -> párrafos y texto base
+// Archivo Black -> títulos, menú y botones
+
+// Texto base / párrafos
+body,
+p {
+  font-family: $fuente-texto;
+}
+
+// Títulos, links del menú y botones
+h1, h2, h3, h4,
+.menu a,
+.btn-lima,
+.btn-borde,
+.btn-nav {
+  font-family: $fuente-titulos;
+}

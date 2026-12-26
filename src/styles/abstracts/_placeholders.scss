@@ -1,0 +1,23 @@
+@use "variables" as *;
+
+// Tarjeta oscura reutilizable -> la usan .mv-card y .servicio-card
+%card {
+  background-color: $gris-card;
+  border: 1px solid $borde-suave;
+  border-radius: $radio-card;
+  padding: 2rem;
+  transition: transform 0.3s ease, border-color 0.3s ease;
+
+  &:hover {
+    transform: scale(1.05);
+    border-color: $lima;
+  }
+}
+
+// Sección de contenido centrada con ancho máximo
+// .quienes y .servicios
+%seccion {
+  color: $blanco;
+  max-width: $ancho-contenido;
+  margin: 0 auto;
+}

@@ -1,0 +1,36 @@
+// ============================================================
+//  VARIABLES  ($variables)
+//  Centraliza todos los valores reutilizables del proyecto.
+//  Cambiando un valor acá, se actualiza en toda la web.
+// ============================================================
+
+// ----------  Colores  ----------
+$lima: #b4e61a; // color de links, hover, botones
+$negro: #000; // fondo principal
+$blanco: #fff; // texto principal
+$gris-card: #111; // fondo de tarjetas y campos del formulario
+
+// Colores con transparencia (derivados del blanco).
+$texto-suave: rgba($blanco, 0.7); // párrafos secundarios
+$texto-tenue: rgba($blanco, 0.85); // ítems de listas
+$texto-placeholder: rgba($blanco, 0.4); // placeholders de inputs
+$borde-suave: rgba($blanco, 0.1); // bordes de tarjetas
+$borde-input: rgba($blanco, 0.15); // bordes de inputs
+$borde-boton: rgba($blanco, 0.4); // borde del botón secundario
+
+// ----------  Tipografía  ----------
+$fuente-titulos: "Archivo Black", sans-serif; // títulos, menú y botones
+$fuente-texto: "Pliant", sans-serif; // párrafos y texto base
+
+// ----------  Medidas / radios  ----------
+$radio-pildora: 999px; // botones tipo píldora
+$radio-card: 16px; // tarjetas
+$radio-chico: 8px; // inputs y listas
+
+// ----------  Layout  ----------
+$ancho-contenido: 1100px; // ancho máximo de las secciones
+
+// ----------  Breakpoints (para el mixin responsive)  ----------
+$bp-desktop: 1024px; // por debajo de esto = tablet y celular
+$bp-tablet: 768px;
+$bp-movil: 480px;

@@ -1,0 +1,24 @@
+// 1) Base: estilos generales del sitio
+@use "base/base";
+@use "base/fondo"; // fondo animado: puntos a la deriva
+@use "base/tipografia"; // Archivo Black + Pliant
+
+// 2) Layout: estructuras grandes
+@use "layout/header";
+@use "layout/footer";
+@use "layout/vista"; // contenedor común de cada vista
+
+// 3) Pages: estilos propios de cada vista
+@use "pages/hero";
+@use "pages/productos";
+@use "pages/detalle";
+@use "pages/carrito";
+@use "pages/checkout";
+@use "pages/perfil";
+
+// 4) Components: piezas reutilizables
+@use "components/buttons";
+@use "components/mensaje";
+@use "components/loader";
+@use "components/contador";
+@use "components/formulario";
